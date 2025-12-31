@@ -1,0 +1,324 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\core\\gametime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:core\\gametime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\core\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:core\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\systems\\physicssystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:systems\\physicssystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\interfaces\\imovable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:interfaces\\imovable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\systems\\collisionsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:systems\\collisionsystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\entities\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:entities\\gameobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\movements\\patrolmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:movements\\patrolmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\movements\\keyboardmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:movements\\keyboardmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\interfaces\\iupdatable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:interfaces\\iupdatable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\interfaces\\iphysicsobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:interfaces\\iphysicsobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\interfaces\\imovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:interfaces\\imovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\interfaces\\idrawable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:interfaces\\idrawable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\interfaces\\icollidable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:interfaces\\icollidable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\extensions\\powerup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:extensions\\powerup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\extensions\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:extensions\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\entities\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:entities\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\entities\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:entities\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|c:\\semester 2\\oop\\lab\\week 13\\firstdesktopapp\\firstdesktopapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:firstdesktopapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FBC64762-BF25-44D8-A093-4015AB615123}|FirstDesktopApp.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PatrolMovement.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Movements\\PatrolMovement.cs",
+              "RelativeDocumentMoniker": "Movements\\PatrolMovement.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Movements\\PatrolMovement.cs",
+              "RelativeToolTip": "Movements\\PatrolMovement.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:14:39.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CollisionSystem.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Systems\\CollisionSystem.cs",
+              "RelativeDocumentMoniker": "Systems\\CollisionSystem.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Systems\\CollisionSystem.cs",
+              "RelativeToolTip": "Systems\\CollisionSystem.cs",
+              "ViewState": "AgIAAHMAAAAAkpmZmZn7v4MAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:16:50.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PhysicsSystem.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Systems\\PhysicsSystem.cs",
+              "RelativeDocumentMoniker": "Systems\\PhysicsSystem.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Systems\\PhysicsSystem.cs",
+              "RelativeToolTip": "Systems\\PhysicsSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:17:30.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IMovable.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\IMovable.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMovable.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\IMovable.cs",
+              "RelativeToolTip": "Interfaces\\IMovable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:09:17.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameObject.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Entities\\GameObject.cs",
+              "RelativeDocumentMoniker": "Entities\\GameObject.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Entities\\GameObject.cs",
+              "RelativeToolTip": "Entities\\GameObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:03:22.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Core\\Game.cs",
+              "RelativeDocumentMoniker": "Core\\Game.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Core\\Game.cs",
+              "RelativeToolTip": "Core\\Game.cs",
+              "ViewState": "AgIAACkAAADgZWZmZmYqwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:01:15.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameTime.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Core\\GameTime.cs",
+              "RelativeDocumentMoniker": "Core\\GameTime.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Core\\GameTime.cs",
+              "RelativeToolTip": "Core\\GameTime.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:01:50.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KeyboardMovement.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Movements\\KeyboardMovement.cs",
+              "RelativeDocumentMoniker": "Movements\\KeyboardMovement.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Movements\\KeyboardMovement.cs",
+              "RelativeToolTip": "Movements\\KeyboardMovement.cs",
+              "ViewState": "AgIAABMAAAAAZWZmZmYPwAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:12:44.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUpdatable.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\IUpdatable.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IUpdatable.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\IUpdatable.cs",
+              "RelativeToolTip": "Interfaces\\IUpdatable.cs",
+              "ViewState": "AgIAAAAAAAAAMzMzMzMbwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:11:10.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IPhysicsObject.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\IPhysicsObject.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IPhysicsObject.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\IPhysicsObject.cs",
+              "RelativeToolTip": "Interfaces\\IPhysicsObject.cs",
+              "ViewState": "AgIAAAMAAADAMjMzMzMbwAgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:10:26.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IMovement.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\IMovement.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IMovement.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\IMovement.cs",
+              "RelativeToolTip": "Interfaces\\IMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:09:43.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IDrawable.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\IDrawable.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IDrawable.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\IDrawable.cs",
+              "RelativeToolTip": "Interfaces\\IDrawable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:08:21.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICollidable.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\ICollidable.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ICollidable.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Interfaces\\ICollidable.cs",
+              "RelativeToolTip": "Interfaces\\ICollidable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:07:54.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PowerUp.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Extensions\\PowerUp.cs",
+              "RelativeDocumentMoniker": "Extensions\\PowerUp.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Extensions\\PowerUp.cs",
+              "RelativeToolTip": "Extensions\\PowerUp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:06:54.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Bullet.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Extensions\\Bullet.cs",
+              "RelativeDocumentMoniker": "Extensions\\Bullet.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Extensions\\Bullet.cs",
+              "RelativeToolTip": "Extensions\\Bullet.cs",
+              "ViewState": "AgIAAAIAAAA2MzMzMzMjwAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:06:24.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Entities\\Player.cs",
+              "RelativeDocumentMoniker": "Entities\\Player.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Entities\\Player.cs",
+              "RelativeToolTip": "Entities\\Player.cs",
+              "ViewState": "AgIAABEAAABgZmZmZsYxwAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:03:45.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Entities\\Enemy.cs",
+              "RelativeDocumentMoniker": "Entities\\Enemy.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Entities\\Enemy.cs",
+              "RelativeToolTip": "Entities\\Enemy.cs",
+              "ViewState": "AgIAAAgAAAAA/v////8AwCYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T09:02:52.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FirstDesktopApp.csproj",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\FirstDesktopApp.csproj",
+              "RelativeDocumentMoniker": "FirstDesktopApp.csproj",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\FirstDesktopApp.csproj",
+              "RelativeToolTip": "FirstDesktopApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-27T09:05:08.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\semester 2\\OOP\\LAB\\week 13\\FirstDesktopApp\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:59:18.523Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
